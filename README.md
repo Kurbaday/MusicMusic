@@ -1,6 +1,6 @@
 # MusicMusic
 
-A Django and SQLite music shop co-created by Harish Katta and Abdullah Albadry. Abdullah finalised the [original project](https://github.com/albadra2/music-shop-django). This portfolio edition removes the development database and shared demo login and reads the Django key from the environment.
+A Django and SQLite music shop I co-developed with a teammate. This version builds on our [original project](https://github.com/albadra2/music-shop-django). This portfolio edition removes the development database and shared demo login and reads the Django key from the environment.
 
 Browse by genre, inspect an album, add it to a basket and sign in for checkout. Staff can create and edit albums. This is a local demonstration with sample inventory.
 
